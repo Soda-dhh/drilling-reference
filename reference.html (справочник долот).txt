@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Справочник долот | Бурильщику</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>🔧 Справочник бурильщика</h1>
+            <p>Информационная поддержка специалистов по бурению нефтяных и газовых скважин</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="reference.html" class="active">Справочник долот</a></li>
+                <li><a href="calculator.html">Калькулятор Pгс</a></li>
+                <li><a href="safety.html">Безопасность</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Классификация буровых долот</h2>
+        <p>По системе IADC (International Association of Drilling Contractors)</p>
+        
+        <table class="drill-table">
+            <thead>
+                <tr><th>Код IADC</th><th>Тип долота</th><th>Применение</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>1-1-1</td><td>Шарошечное, мягкие породы</td><td>Песок, глина, рыхлые отложения</td></tr>
+                <tr><td>4-1-1</td><td>Шарошечное, средние породы</td><td>Известняк, мергель</td></tr>
+                <tr><td>6-1-1</td><td>Шарошечное, твердые породы</td><td>Крепкий известняк, доломит</td></tr>
+                <tr><td>M323</td><td>PDC (поликристаллические алмазы)</td><td>Высокая скорость бурения в мягких и средних породах</td></tr>
+            </tbody>
+        </table>
+
+        <div class="info-box">
+            <h3>Рекомендации по выбору долота</h3>
+            <ul>
+                <li><strong>Мягкие породы (глина, песок):</strong> долота с зубьями большой высоты, шарошечные типа М.</li>
+                <li><strong>Средние породы (известняк):</strong> долота типа МЗ, ПЗ, PDC.</li>
+                <li><strong>Твердые породы (доломит, крепкий известняк):</strong> долота типа Т, К, с фрезерованными зубьями.</li>
+            </ul>
+        </div>
+    </main>
+    <footer>
+        <p>© 2025 | Справочник бурильщика</p>
+    </footer>
+</body>
+</html>

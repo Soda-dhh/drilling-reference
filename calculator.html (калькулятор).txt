@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор гидростатики</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>🔧 Справочник бурильщика</h1>
+            <p>Информационная поддержка специалистов по бурению нефтяных и газовых скважин</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="reference.html">Справочник долот</a></li>
+                <li><a href="calculator.html" class="active">Калькулятор Pгс</a></li>
+                <li><a href="safety.html">Безопасность</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Расчет гидростатического давления на забой</h2>
+        <p><strong>Формула:</strong> P = ρ × g × H, где g = 9.81 м/с²</p>
+        <p><em>Результат выводится в МПа (мегапаскалях)</em></p>
+        
+        <div class="calc-form">
+            <label>Плотность бурового раствора ρ (кг/м³):</label>
+            <input type="number" id="density" placeholder="Например, 1200 (для глинистого раствора)">
+            
+            <label>Глубина скважины H (м):</label>
+            <input type="number" id="depth" placeholder="Например, 2500">
+            
+            <button onclick="calculatePressure()">Рассчитать давление</button>
+            
+            <h3>Результат:</h3>
+            <div id="result" class="result-box">Давление на забой: --- МПа</div>
+        </div>
+    </main>
+    <footer>
+        <p>© 2025 | Справочник бурильщика</p>
+    </footer>
+    <script>
+        function calculatePressure() {
+            let rho = parseFloat(document.getElementById('density').value);
+            let h = parseFloat(document.getElementById('depth').value);
+            if(rho > 0 && h > 0) {
+                let pMPa = (rho * 9.81 * h) / 1000000;
+                document.getElementById('result').innerHTML = `Давление на забой: ${pMPa.toFixed(2)} МПа`;
+            } else {
+                document.getElementById('result').innerHTML = "Ошибка: введите корректные значения плотности и глубины.";
+            }
+        }
+    </script>
+</body>
+</html>
